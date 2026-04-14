@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ========== ЗАДАНИЕ 2: Конфигурация путей для FileProvider ========== -->
+<!-- Этот файл определяет, к каким директориям FileProvider имеет доступ -->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Доступ к файлам в кэше приложения -->
+    <cache-path name="cache" path="/" />
+    <!-- Доступ к файлам в приватной директории приложения -->
+    <files-path name="files" path="/" />
+    <!-- Доступ к файлам во внешнем хранилище -->
+    <external-path name="external" path="/" />
+    <!-- Доступ к файлам в публичной директории внешнего хранилища -->
+    <external-files-path name="external_files" path="/" />
+    <!-- Доступ к изображениям через MediaStore (для Android 10+) -->
+    <external-cache-path name="external_cache" path="/" />
+</paths>
