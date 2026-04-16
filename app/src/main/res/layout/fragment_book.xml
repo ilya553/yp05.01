@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ========== ОБНОВЛЁННЫЙ МАКЕТ С ОБЛОЖКОЙ И КАМЕРОЙ ========== -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- ========== ШАГ 3: ВКЛЮЧЕНИЕ МАКЕТА С КАМЕРОЙ И НАЗВАНИЕМ ========== -->
+        <include layout="@layout/view_camera_and_title" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Дата добавления:"
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/book_date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:layout_marginBottom="16dp"
+            tools:text="01.01.2024"/>
+
+        <CheckBox
+            android:id="@+id/book_readed"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Прочитана"
+            android:textSize="16sp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:minHeight="48dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Существующая секция выбора обложки из галереи -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Обложка книги (из галереи):"
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray"/>
+
+        <ImageView
+            android:id="@+id/book_cover_image"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerInside"
+            android:background="@drawable/image_placeholder_background"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:contentDescription="Обложка книги"
+            android:src="@android:drawable/ic_menu_gallery" />
+
+        <Button
+            android:id="@+id/book_pick_cover"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/pick_cover"
+            android:drawableLeft="@android:drawable/ic_menu_gallery"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/book_date_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Выбрать дату"
+            android:layout_marginTop="8dp"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/book_time_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Выбрать время"
+            android:layout_marginTop="8dp"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/book_report"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/book_report_text"
+            android:drawableLeft="@android:drawable/ic_menu_send"
+            android:padding="12dp"
+            android:layout_marginTop="16dp" />
+
+        <Button
+            android:id="@+id/book_report_with_cover"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/send_report_with_cover"
+            android:drawableLeft="@android:drawable/ic_menu_share"
+            android:padding="12dp"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/book_search_web"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/search_book_web"
+            android:drawableLeft="@android:drawable/ic_menu_search"
+            android:padding="12dp"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+</ScrollView>

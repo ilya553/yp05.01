@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">BookDepository</string>
+    <string name="book_title_hint">Введите название книги</string>
+    <string name="date_picker_title">Дата начала прочтения:</string>
+
+    <string name="new_book">Новая книга</string>
+    <string name="show_subtitle">Показать подзаголовок</string>
+    <string name="hide_subtitle">Скрыть подзаголовок</string>
+    <string name="subtitle_format">%1$d книг</string>
+
+    <!-- ПРАВИЛЬНОЕ СКЛОНЕНИЕ ДЛЯ РУССКОГО ЯЗЫКА -->
+    <plurals name="subtitle_plural">
+        <item quantity="one">%1$d книга</item>
+        <item quantity="few">%1$d книги</item>
+        <item quantity="many">%1$d книг</item>
+        <item quantity="other">%1$d книг</item>
+    </plurals>
+
+    <!-- ========== ШАГ 1: Добавление строковых ресурсов для отчёта ========== -->
+
+    <!-- Новая кнопка для отчёта -->
+    <string name="book_report_text">Отправить отчёт о прочтении</string>
+
+    <!-- Форматная строка для отчёта с заполнителями %1$s (название), %2$s (дата), %3$s (статус) -->
+    <string name="book_report">%1$s\nКнига была запланирована к прочтению %2$s и %3$s</string>
+
+    <!-- Статус прочтения -->
+    <string name="book_report_readed">Книга прочитана</string>
+    <string name="book_report_unreaded">Книга не прочитана</string>
+
+    <!-- Тема письма и заголовок выбора -->
+    <string name="book_report_subject">BookDepository: отчёт о прочтении</string>
+    <string name="send_report">Отправить отчёт о прочтении через</string>
+
+    <!-- ========== САМОСТОЯТЕЛЬНОЕ ЗАДАНИЕ 1: строки для кнопки поиска ========== -->
+    <string name="search_book_web">Найти книгу в Интернете</string>
+
+    <!-- ========== СТРОКИ ДЛЯ СООБЩЕНИЙ ОБ ОШИБКАХ (ИСПРАВЛЯЮТ Cannot resolve symbol) ========== -->
+    <string name="no_browser">Нет браузера для открытия ссылки</string>
+    <string name="no_apps_for_sharing">Нет приложений для отправки сообщений</string>
+
+    <!-- ========== МЕНЮ УДАЛЕНИЯ КНИГИ ========== -->
+    <string name="delete_book">Удалить книгу</string>
+
+    <!-- ========== САМОСТОЯТЕЛЬНОЕ ЗАДАНИЕ 2: Строки для обложки ========== -->
+    <string name="pick_cover">Выбрать обложку</string>
+    <string name="send_report_with_cover">Отправить отчёт с обложкой</string>
+    <string name="no_gallery_app">Нет приложения для выбора изображений</string>
+    <string name="select_cover_first">Сначала выберите обложку книги</string>
+    <string name="send_cover_chooser">Отправить отчёт с обложкой через</string>
+
+    <!-- ЗАДАНИЕ 3: Поделиться списком -->
+    <string name="share_list">Поделиться списком</string>
+    <string name="share_list_subject">Мой список книг из BookDepository</string>
+    <string name="share_list_chooser">Поделиться списком через</string>
+    <string name="book_list_empty">Список книг пуст</string>
+    <string name="share_list_format">📚 Мой список книг:\n\n%1$s</string>
+    <string name="share_list_item_format">• %1$s — %2$s\n</string>
+    <string name="status_read">прочитана</string>
+    <string name="status_unread">не прочитана</string>
+
+    <!-- Для лабораторной работы №15 -->
+    <string name="book_title_label">Название книги</string>
+    <string name="take_photo">Сделать фото</string>
+    <string name="no_camera_app">Приложение камеры не найдено</string>
+    <string name="camera_permission_required">Разрешение на камеру необходимо для добавления фото</string>
+    <string name="photo_detail">Фотография обложки</string>
+
+</resources>
