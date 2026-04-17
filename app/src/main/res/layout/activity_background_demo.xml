@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Макет для демонстрации фоновых задач
+    Содержит:
+    - Секцию таймера с Handler
+    - Секцию одиночной загрузки с AsyncTask
+    - Секцию параллельных задач (доп. задание)
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Заголовок экрана -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Фоновые задачи в Android"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <!-- ==================== ЧАСТЬ 1: ТАЙМЕР С HANDLER ==================== -->
+        <!--
+            Демонстрация использования Handler для периодического обновления UI
+            Handler работает в главном потоке и не блокирует интерфейс
+        -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. Таймер (Handler)"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <!-- Отображение счетчика секунд -->
+        <TextView
+            android:id="@+id/timer_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0 секунд"
+            android:textSize="32sp"
+            android:textAlignment="center"
+            android:padding="16dp"
+            android:layout_marginTop="8dp" />
+
+        <!-- Кнопка запуска таймера -->
+        <Button
+            android:id="@+id/start_timer_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Запустить таймер" />
+
+        <!-- Кнопка остановки таймера (изначально неактивна) -->
+        <Button
+            android:id="@+id/stop_timer_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Остановить таймер"
+            android:enabled="false" />
+
+        <!-- Горизонтальный разделитель -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@android:color/darker_gray"
+            android:layout_marginVertical="24dp" />
+
+        <!-- ==================== ЧАСТЬ 2: ASYNCTASK ЗАГРУЗКА ==================== -->
+        <!--
+            Демонстрация AsyncTask для эмуляции загрузки данных
+            Показывает прогресс и обрабатывает ошибки/отмену
+        -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2. Фоновая загрузка (AsyncTask)"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!--
+            ProgressBar в режиме determinate - показывает точный процент выполнения
+            style="?android:attr/progressBarStyleHorizontal" - горизонтальный стиль
+        -->
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" />
+
+        <!-- Текстовое отображение прогресса в процентах -->
+        <TextView
+            android:id="@+id/progress_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Прогресс: 0%"
+            android:textAlignment="center"
+            android:padding="8dp" />
+
+        <!-- Кнопка запуска загрузки -->
+        <Button
+            android:id="@+id/start_loading_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Загрузить данные" />
+
+        <!-- Кнопка отмены загрузки (доп. задание 1) -->
+        <Button
+            android:id="@+id/cancel_loading_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Отменить загрузку"
+            android:enabled="false"
+            android:layout_marginTop="8dp" />
+
+        <!-- Кнопка для симуляции ошибки (доп. задание 2) -->
+        <Button
+            android:id="@+id/error_loading_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Загрузить с возможной ошибкой"
+            android:layout_marginTop="8dp" />
+
+        <!-- Отображение результата загрузки или ошибки -->
+        <TextView
+            android:id="@+id/result_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textAlignment="center"
+            android:padding="8dp" />
+
+        <!-- Горизонтальный разделитель -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@android:color/darker_gray"
+            android:layout_marginVertical="24dp" />
+
+        <!-- ==================== ЧАСТЬ 3: ПАРАЛЛЕЛЬНЫЕ ЗАДАЧИ ==================== -->
+        <!--
+            Дополнительное задание 3: Параллельное выполнение нескольких задач
+            Демонстрация одновременной работы нескольких потоков
+        -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3. Параллельные задачи (доп. задание)"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Задача 1 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Задача 1:"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <ProgressBar
+            android:id="@+id/parallel_progress_1"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/parallel_text_1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Готово"
+            android:textAlignment="center" />
+
+        <!-- Задача 2 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Задача 2:"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <ProgressBar
+            android:id="@+id/parallel_progress_2"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/parallel_text_2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Готово"
+            android:textAlignment="center" />
+
+        <!-- Задача 3 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Задача 3:"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <ProgressBar
+            android:id="@+id/parallel_progress_3"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/parallel_text_3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Готово"
+            android:textAlignment="center" />
+
+        <!-- Кнопка запуска параллельных задач -->
+        <Button
+            android:id="@+id/start_parallel_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Запустить параллельные задачи"
+            android:layout_marginTop="16dp" />
+
+        <!-- Кнопка остановки всех параллельных задач -->
+        <Button
+            android:id="@+id/stop_parallel_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Остановить все задачи"
+            android:enabled="false"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Кнопка перехода к уведомлениям -->
+        <Button
+            android:id="@+id/go_to_notifications_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Перейти к уведомлениям (Часть 2)"
+            android:backgroundTint="@android:color/holo_blue_dark"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>
